@@ -1,0 +1,1493 @@
+[
+    {
+        "id": 1,
+        "doctrine": "Bibliology (The Word of God)",
+        "summary": "We believe the Bible to be the inspired, the only infallible, authoritative Word of God.",
+        "discussion": "The Bible is God's written revelation to man. It is inspired by the Holy Spirit (God-breathed), meaning that God superintended the human authors so that, using their own individual personalities and styles, they composed and recorded without error His revelation to man. It is the supreme source of truth for Christian beliefs and living.",
+        "key_points": [
+            {
+                "point": "The Bible is divinely inspired (God-breathed).",
+                "scriptures": [
+                    "2 Timothy 3:16",
+                    "2 Peter 1:21"
+                ]
+            },
+            {
+                "point": "It is the only infallible rule of faith and practice.",
+                "scriptures": [
+                    "Psalm 19:7",
+                    "Isaiah 8:20"
+                ]
+            },
+            {
+                "point": "It was written by human authors under the superintendence of the Holy Spirit.",
+                "scriptures": [
+                    "2 Peter 1:20-21"
+                ]
+            },
+            {
+                "point": "It is inerrant in its original manuscripts.",
+                "scriptures": [
+                    "Psalm 12:6",
+                    "Proverbs 30:5"
+                ]
+            },
+            {
+                "point": "It is authoritative for all areas of life.",
+                "scriptures": [
+                    "Matthew 4:4",
+                    "Luke 16:31"
+                ]
+            },
+            {
+                "point": "It comprises 66 books (39 OT, 27 NT).",
+                "scriptures": [
+                    "Luke 24:44",
+                    "2 Peter 3:15-16"
+                ]
+            },
+            {
+                "point": "It serves as God's revelation of Himself to humanity.",
+                "scriptures": [
+                    "Hebrews 1:1-2",
+                    "John 20:31"
+                ]
+            },
+            {
+                "point": "It is sufficient for salvation and godliness.",
+                "scriptures": [
+                    "2 Timothy 3:15",
+                    "James 1:21"
+                ]
+            },
+            {
+                "point": "It is immutable and enduring; it will never pass away.",
+                "scriptures": [
+                    "Matthew 24:35",
+                    "Isaiah 40:8"
+                ]
+            },
+            {
+                "point": "It is powerful and active, able to judge the thoughts and attitudes of the heart.",
+                "scriptures": [
+                    "Hebrews 4:12"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Deuteronomy 4:2",
+                    "Deuteronomy 6:6-9",
+                    "Joshua 1:8"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 19:7-11",
+                    "Psalm 119:11",
+                    "Psalm 119:105",
+                    "Psalm 119:160",
+                    "Isaiah 40:8",
+                    "Isaiah 55:11",
+                    "Jeremiah 23:29"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 4:4",
+                    "Matthew 5:17-18",
+                    "Matthew 24:35",
+                    "Luke 11:28",
+                    "John 5:39",
+                    "John 17:17"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Romans 15:4",
+                    "1 Thessalonians 2:13",
+                    "2 Timothy 3:15-17",
+                    "Hebrews 4:12",
+                    "1 Peter 1:23-25",
+                    "2 Peter 1:20-21"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "doctrine": "Theology Proper (God the Father)",
+        "summary": "There is one God, eternally existent in three persons: Father, Son, and Holy Spirit.",
+        "discussion": "God is the Creator and Ruler of the universe. He is infinite, eternal, unchangeable, and perfect in holiness, wisdom, power, and love. As Father, He reigns with providential care over His universe, His creatures, and the flow of the stream of human history according to the purposes of His grace.",
+        "key_points": [
+            {
+                "point": "There is one distinct God.",
+                "scriptures": [
+                    "Deuteronomy 6:4",
+                    "1 Corinthians 8:4"
+                ]
+            },
+            {
+                "point": "God exists eternally in three persons: Father, Son, and Holy Spirit.",
+                "scriptures": [
+                    "Matthew 28:19",
+                    "2 Corinthians 13:14"
+                ]
+            },
+            {
+                "point": "God is the Creator of the universe.",
+                "scriptures": [
+                    "Genesis 1:1",
+                    "Isaiah 45:18"
+                ]
+            },
+            {
+                "point": "God is sovereign and rules over all.",
+                "scriptures": [
+                    "Psalm 115:3",
+                    "Daniel 4:35"
+                ]
+            },
+            {
+                "point": "God is omnipotent (all-powerful).",
+                "scriptures": [
+                    "Jeremiah 32:17",
+                    "Revelation 19:6"
+                ]
+            },
+            {
+                "point": "God is omnipresent (everywhere present).",
+                "scriptures": [
+                    "Psalm 139:7-10",
+                    "Jeremiah 23:24"
+                ]
+            },
+            {
+                "point": "God is omniscient (all-knowing).",
+                "scriptures": [
+                    "Psalm 147:5",
+                    "1 John 3:20"
+                ]
+            },
+            {
+                "point": "God is immutable (unchanging).",
+                "scriptures": [
+                    "Malachi 3:6",
+                    "James 1:17"
+                ]
+            },
+            {
+                "point": "God is holy and perfect in righteousness.",
+                "scriptures": [
+                    "Isaiah 6:3",
+                    "1 Peter 1:16"
+                ]
+            },
+            {
+                "point": "God is love, and His mercy endures forever.",
+                "scriptures": [
+                    "1 John 4:8",
+                    "Romans 5:8"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 1:1",
+                    "Exodus 3:14",
+                    "Exodus 20:2-3",
+                    "Deuteronomy 6:4"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 90:2",
+                    "Psalm 103:13",
+                    "Isaiah 40:28",
+                    "Isaiah 43:10-13",
+                    "Isaiah 44:6",
+                    "Malachi 2:10"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 6:9",
+                    "Matthew 28:19",
+                    "Mark 12:29",
+                    "John 4:24",
+                    "John 17:3"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Romans 1:20",
+                    "1 Corinthians 8:6",
+                    "Ephesians 4:6",
+                    "1 Timothy 1:17",
+                    "1 Timothy 6:15-16",
+                    "1 John 4:16"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "doctrine": "Christology (Jesus Christ)",
+        "summary": "We believe in the deity of our Lord Jesus Christ, in His virgin birth, in His sinless life, in His miracles, in His vicarious and atoning death, in His bodily resurrection, in His ascension to the right hand of the Father, and in His personal return in power and glory.",
+        "discussion": "Jesus Christ is the eternal Son of God. In His incarnation as Jesus Christ, He was conceived of the Holy Spirit and born of the virgin Mary. He lived a sinless human life and offered Himself as the perfect sacrifice for the sins of the world by dying on a cross. He arose from the dead after three days to demonstrate His power over sin and death.",
+        "key_points": [
+            {
+                "point": "Jesus Christ is the eternal Son of God.",
+                "scriptures": [
+                    "John 1:1",
+                    "John 8:58"
+                ]
+            },
+            {
+                "point": "He became flesh through the virgin birth.",
+                "scriptures": [
+                    "Isaiah 7:14",
+                    "Matthew 1:23"
+                ]
+            },
+            {
+                "point": "He is fully God and fully man (Hypostatic Union).",
+                "scriptures": [
+                    "John 1:14",
+                    "Colossians 2:9"
+                ]
+            },
+            {
+                "point": "He lived a sinless, perfect life.",
+                "scriptures": [
+                    "Hebrews 4:15",
+                    "2 Corinthians 5:21"
+                ]
+            },
+            {
+                "point": "He died a substitutionary death on the cross for our sins.",
+                "scriptures": [
+                    "1 Peter 2:24",
+                    "Romans 5:8"
+                ]
+            },
+            {
+                "point": "He rose bodily from the grave on the third day.",
+                "scriptures": [
+                    "1 Corinthians 15:3-4",
+                    "Matthew 28:6"
+                ]
+            },
+            {
+                "point": "He ascended into heaven and is seated at the right hand of the Father.",
+                "scriptures": [
+                    "Acts 1:9",
+                    "Hebrews 1:3"
+                ]
+            },
+            {
+                "point": "He intercedes for believers as our High Priest.",
+                "scriptures": [
+                    "Hebrews 7:25",
+                    "Romans 8:34"
+                ]
+            },
+            {
+                "point": "He will return physically to judge the living and the dead.",
+                "scriptures": [
+                    "Acts 1:11",
+                    "Revelation 19:11-16"
+                ]
+            },
+            {
+                "point": "He is the only mediator between God and man.",
+                "scriptures": [
+                    "1 Timothy 2:5",
+                    "Hebrews 9:15"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 3:15",
+                    "Genesis 49:10",
+                    "Numbers 24:17",
+                    "Deuteronomy 18:15"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 2:7",
+                    "Psalm 22:1-31",
+                    "Isaiah 7:14",
+                    "Isaiah 9:6",
+                    "Isaiah 53:1-12",
+                    "Micah 5:2"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 1:18-23",
+                    "Matthew 16:16",
+                    "Luke 1:35",
+                    "John 1:1-14",
+                    "John 3:16",
+                    "John 14:6",
+                    "John 20:28"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Romans 1:3-4",
+                    "1 Corinthians 15:3-4",
+                    "2 Corinthians 5:21",
+                    "Philippians 2:5-11",
+                    "Colossians 1:15-20",
+                    "Hebrews 1:1-3",
+                    "1 Peter 2:22-24"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "doctrine": "Pneumatology (The Holy Spirit)",
+        "summary": "We believe in the present ministry of the Holy Spirit by whose indwelling the Christian is enabled to live a godly life.",
+        "discussion": "The Holy Spirit is the Spirit of God, fully divine. He exalts Christ. He convicts men of sin, of righteousness, and of judgment. He calls men to the Saviour, and effects regeneration. At the moment of regeneration He baptizes every believer into the Body of Christ. He cultivates Christian character, comforts believers, and bestows the spiritual gifts by which they serve God.",
+        "key_points": [
+            {
+                "point": "The Holy Spirit is fully God, the third person of the Trinity.",
+                "scriptures": [
+                    "Acts 5:3-4",
+                    "2 Corinthians 3:17"
+                ]
+            },
+            {
+                "point": "He was active in creation and the inspiration of Scripture.",
+                "scriptures": [
+                    "Genesis 1:2",
+                    "2 Peter 1:21"
+                ]
+            },
+            {
+                "point": "He convicts the world of sin, righteousness, and judgment.",
+                "scriptures": [
+                    "John 16:8-11"
+                ]
+            },
+            {
+                "point": "He regenerates (brings new life to) the believer at salvation.",
+                "scriptures": [
+                    "Titus 3:5",
+                    "John 3:5"
+                ]
+            },
+            {
+                "point": "He indwells every believer from the moment of salvation.",
+                "scriptures": [
+                    "1 Corinthians 6:19",
+                    "Romans 8:9"
+                ]
+            },
+            {
+                "point": "He seals the believer for the day of redemption.",
+                "scriptures": [
+                    "Ephesians 1:13",
+                    "Ephesians 4:30"
+                ]
+            },
+            {
+                "point": "He guides believers into all truth.",
+                "scriptures": [
+                    "John 16:13",
+                    "Romans 8:14"
+                ]
+            },
+            {
+                "point": "He empowers believers for witness and service.",
+                "scriptures": [
+                    "Acts 1:8",
+                    "Zechariah 4:6"
+                ]
+            },
+            {
+                "point": "He bestows spiritual gifts for the edification of the church.",
+                "scriptures": [
+                    "1 Corinthians 12:7-11"
+                ]
+            },
+            {
+                "point": "He produces the fruit of the Spirit in a believer's life.",
+                "scriptures": [
+                    "Galatians 5:22-23"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 1:2",
+                    "Genesis 6:3",
+                    "Exodus 31:3"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 51:11",
+                    "Psalm 139:7",
+                    "Isaiah 61:1",
+                    "Ezekiel 36:26-27",
+                    "Joel 2:28-29"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 28:19",
+                    "Luke 4:18-19",
+                    "John 3:5-8",
+                    "John 14:16-17",
+                    "John 14:26",
+                    "John 16:7-14"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Acts 1:8",
+                    "Acts 2:1-4",
+                    "Romans 8:9-16",
+                    "Romans 8:26-27",
+                    "1 Corinthians 2:10-13",
+                    "1 Corinthians 6:19",
+                    "1 Corinthians 12:7-13",
+                    "Ephesians 1:13-14",
+                    "Ephesians 4:30",
+                    "Galatians 5:16-25"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "doctrine": "Anthropology (Man)",
+        "summary": "God created man in His own image, for fellowship with Him.",
+        "discussion": "Man was created by the special act of God, in His own image, and is the crowning work of His creation. In the beginning man was innocent of sin and was endowed by his Creator with freedom of choice. The sacredness of human personality is evident in that God created man in His own image, and in that Christ died for man; therefore, every person of every race possesses full dignity and is worthy of respect and Christian love.",
+        "key_points": [
+            {
+                "point": "Man was created by a direct act of God.",
+                "scriptures": [
+                    "Genesis 1:27",
+                    "Genesis 2:7"
+                ]
+            },
+            {
+                "point": "Man was created in the image and likeness of God (Imago Dei).",
+                "scriptures": [
+                    "Genesis 1:26-27",
+                    "James 3:9"
+                ]
+            },
+            {
+                "point": "Man was originally innocent and free from sin.",
+                "scriptures": [
+                    "Genesis 1:31",
+                    "Ecclesiastes 7:29"
+                ]
+            },
+            {
+                "point": "Man consists of body, soul/spirit (material and immaterial).",
+                "scriptures": [
+                    "Matthew 10:28",
+                    "1 Thessalonians 5:23"
+                ]
+            },
+            {
+                "point": "Man was created for fellowship with God.",
+                "scriptures": [
+                    "Genesis 3:8",
+                    "1 John 1:3"
+                ]
+            },
+            {
+                "point": "Man was given dominion over the earth.",
+                "scriptures": [
+                    "Genesis 1:26",
+                    "Psalm 8:6"
+                ]
+            },
+            {
+                "point": "Human life is sacred from conception to natural death.",
+                "scriptures": [
+                    "Genesis 9:6",
+                    "Psalm 139:13"
+                ]
+            },
+            {
+                "point": "God created man as male and female with distinct roles but equal value.",
+                "scriptures": [
+                    "Genesis 1:27",
+                    "Matthew 19:4"
+                ]
+            },
+            {
+                "point": "Every human being possesses inherent dignity.",
+                "scriptures": [
+                    "Psalm 8:5",
+                    "1 Peter 2:17"
+                ]
+            },
+            {
+                "point": "Man's chief end is to glorify God and enjoy Him forever.",
+                "scriptures": [
+                    "Isaiah 43:7",
+                    "1 Corinthians 10:31"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 1:26-27",
+                    "Genesis 2:7",
+                    "Genesis 2:18-25",
+                    "Genesis 5:1-2",
+                    "Genesis 9:6"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 8:3-6",
+                    "Psalm 100:3",
+                    "Psalm 139:13-16",
+                    "Isaiah 43:7",
+                    "Jeremiah 1:5"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 10:28-31",
+                    "Matthew 19:4-6",
+                    "Mark 10:6-9",
+                    "Luke 12:6-7"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Acts 17:26-29",
+                    "Romans 5:12-19",
+                    "1 Corinthians 11:7",
+                    "Colossians 1:16",
+                    "Colossians 3:10",
+                    "James 3:9"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "doctrine": "Hamartiology (Sin)",
+        "summary": "Through the temptation of Satan, man transgressed the command of God, and fell from his original innocence.",
+        "discussion": "By his free choice man sinned against God and brought sin into the human race. Through the temptation of Satan man transgressed the command of God, and fell from his original innocence whereby his posterity inherit a nature and an environment inclined toward sin. Therefore, as soon as they are capable of moral action, they become transgressors and are under condemnation.",
+        "key_points": [
+            {
+                "point": "Sin is any want of conformity to or transgression of the law of God.",
+                "scriptures": [
+                    "1 John 3:4",
+                    "Romans 14:23"
+                ]
+            },
+            {
+                "point": "Sin entered the world through Adam's disobedience.",
+                "scriptures": [
+                    "Romans 5:12",
+                    "1 Corinthians 15:21"
+                ]
+            },
+            {
+                "point": "As a result of the Fall, all humans inherit a sin nature.",
+                "scriptures": [
+                    "Psalm 51:5",
+                    "Ephesians 2:3"
+                ]
+            },
+            {
+                "point": "Sin separates humanity from a holy God.",
+                "scriptures": [
+                    "Isaiah 59:2",
+                    "Habakkuk 1:13"
+                ]
+            },
+            {
+                "point": "The penalty for sin is physical and spiritual death.",
+                "scriptures": [
+                    "Romans 6:23",
+                    "Ezekiel 18:20"
+                ]
+            },
+            {
+                "point": "Humans are totally depraved; every part of their being is affected by sin.",
+                "scriptures": [
+                    "Jeremiah 17:9",
+                    "Romans 3:10-12"
+                ]
+            },
+            {
+                "point": "We sin by nature and by choice.",
+                "scriptures": [
+                    "Ephesians 2:3",
+                    "Isaiah 53:6"
+                ]
+            },
+            {
+                "point": "Sin enslaves the unregenerate heart.",
+                "scriptures": [
+                    "John 8:34",
+                    "Romans 6:16"
+                ]
+            },
+            {
+                "point": "There is no remission of sin without the shedding of blood.",
+                "scriptures": [
+                    "Hebrews 9:22",
+                    "Leviticus 17:11"
+                ]
+            },
+            {
+                "point": "Only God can forgive sin.",
+                "scriptures": [
+                    "Mark 2:7",
+                    "Psalm 130:4"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 3:1-24",
+                    "Genesis 4:7",
+                    "Genesis 6:5",
+                    "Genesis 8:21",
+                    "Exodus 32:33"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 14:1-3",
+                    "Psalm 51:5",
+                    "Isaiah 53:6",
+                    "Isaiah 59:2",
+                    "Isaiah 64:6",
+                    "Jeremiah 17:9"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 15:19",
+                    "Mark 7:21-23",
+                    "John 3:19",
+                    "John 8:34",
+                    "John 8:44"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Romans 1:18-32",
+                    "Romans 3:10-18",
+                    "Romans 3:23",
+                    "Romans 5:12-21",
+                    "Romans 6:23",
+                    "Galatians 5:19-21",
+                    "Ephesians 2:1-3",
+                    "1 John 1:8-10",
+                    "1 John 3:4"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "doctrine": "Soteriology (Salvation)",
+        "summary": "Salvation is the gift of God brought to man by grace and received by personal faith in the Lord Jesus Christ.",
+        "discussion": "Salvation involves the redemption of the whole man, and is offered freely to all who accept Jesus Christ as Lord and Saviour, who by His own blood obtained eternal redemption for the believer. In its broadest sense salvation includes regeneration, justification, sanctification, and glorification. It is by grace through faith, apart from works.",
+        "key_points": [
+            {
+                "point": "Salvation is by grace alone, not by works.",
+                "scriptures": [
+                    "Ephesians 2:8-9",
+                    "Titus 3:5"
+                ]
+            },
+            {
+                "point": "Salvation is through faith alone in Christ alone.",
+                "scriptures": [
+                    "Romans 3:28",
+                    "Galatians 2:16"
+                ]
+            },
+            {
+                "point": "Justification is the legal declaration that a sinner is righteous in God's sight.",
+                "scriptures": [
+                    "Romans 5:1",
+                    "Romans 8:30"
+                ]
+            },
+            {
+                "point": "Regeneration is the spiritual rebirth (being born again).",
+                "scriptures": [
+                    "John 3:3",
+                    "1 Peter 1:23"
+                ]
+            },
+            {
+                "point": "Redemption is the buying back of the sinner from the slave market of sin.",
+                "scriptures": [
+                    "Ephesians 1:7",
+                    "Colossians 1:14"
+                ]
+            },
+            {
+                "point": "Propitiation is the satisfaction of God's wrath against sin.",
+                "scriptures": [
+                    "Romans 3:25",
+                    "1 John 2:2"
+                ]
+            },
+            {
+                "point": "Sanctification is the process of being made holy.",
+                "scriptures": [
+                    "1 Thessalonians 4:3",
+                    "Hebrews 10:14"
+                ]
+            },
+            {
+                "point": "Glorification is the final state of perfection in heaven.",
+                "scriptures": [
+                    "Romans 8:30",
+                    "Philippians 3:21"
+                ]
+            },
+            {
+                "point": "Salvation is a free gift offered to all.",
+                "scriptures": [
+                    "Romans 6:23",
+                    "Revelation 22:17"
+                ]
+            },
+            {
+                "point": "True believers are eternally secure in Christ.",
+                "scriptures": [
+                    "John 10:28-29",
+                    "Romans 8:38-39"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 15:6",
+                    "Exodus 14:13"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 3:8",
+                    "Psalm 37:39",
+                    "Isaiah 1:18",
+                    "Isaiah 12:2",
+                    "Isaiah 45:22",
+                    "Isaiah 53:5",
+                    "Isaiah 55:1-7",
+                    "Jonah 2:9"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 1:21",
+                    "Luke 19:10",
+                    "John 1:12",
+                    "John 3:3-18",
+                    "John 5:24",
+                    "John 10:9",
+                    "John 10:28-29"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Acts 4:12",
+                    "Acts 16:31",
+                    "Romans 1:16",
+                    "Romans 5:1-9",
+                    "Romans 6:23",
+                    "Romans 10:9-13",
+                    "2 Corinthians 5:17-21",
+                    "Ephesians 2:8-9",
+                    "Philippians 2:12-13",
+                    "Titus 2:11-14",
+                    "Titus 3:5-7",
+                    "Hebrews 7:25",
+                    "1 Peter 1:18-19"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "doctrine": "Ecclesiology (The Church)",
+        "summary": "We believe in the spiritual unity of believers in our Lord Jesus Christ, comprising the Body of Christ.",
+        "discussion": "The Church is a unique spiritual organism made up of all born-again believers in this present age. The Church is the Body of Christ, the habitation of God through the Spirit, with divine appointments for the fulfillment of her Great Commission. Each local church is an autonomous congregation of baptized believers, associated by covenant in the faith and fellowship of the Gospel.",
+        "key_points": [
+            {
+                "point": "The Church is the Body of Christ, with Christ as the Head.",
+                "scriptures": [
+                    "Ephesians 1:22-23",
+                    "Colossians 1:18"
+                ]
+            },
+            {
+                "point": "The Universal Church includes all true believers from Pentecost to the Rapture.",
+                "scriptures": [
+                    "Matthew 16:18",
+                    "Ephesians 5:25"
+                ]
+            },
+            {
+                "point": "The local church is a gathering of baptized believers for worship and service.",
+                "scriptures": [
+                    "Acts 14:23",
+                    "1 Corinthians 1:2"
+                ]
+            },
+            {
+                "point": "The mission of the church is the Great Commission (make disciples).",
+                "scriptures": [
+                    "Matthew 28:19-20",
+                    "Acts 1:8"
+                ]
+            },
+            {
+                "point": "The two ordinances of the church are Baptism and the Lord's Supper.",
+                "scriptures": [
+                    "Matthew 28:19",
+                    "1 Corinthians 11:23-26"
+                ]
+            },
+            {
+                "point": "The two offices of the church are Pastors/Elders and Deacons.",
+                "scriptures": [
+                    "1 Timothy 3:1-13",
+                    "Titus 1:5-9"
+                ]
+            },
+            {
+                "point": "Believers are called to use their spiritual gifts within the church.",
+                "scriptures": [
+                    "Romans 12:6-8",
+                    "1 Peter 4:10"
+                ]
+            },
+            {
+                "point": "The church is the pillar and ground of the truth.",
+                "scriptures": [
+                    "1 Timothy 3:15"
+                ]
+            },
+            {
+                "point": "The church is to be separate from the world while engaging the world.",
+                "scriptures": [
+                    "John 17:14-18",
+                    "Romans 12:2"
+                ]
+            },
+            {
+                "point": "Christ loves the church and gave Himself for her.",
+                "scriptures": [
+                    "Ephesians 5:25",
+                    "Acts 20:28"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Exodus 19:5-6",
+                    "Deuteronomy 7:6"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 22:22",
+                    "Psalm 133:1",
+                    "Isaiah 2:1-11"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 16:18-19",
+                    "Matthew 18:15-20",
+                    "Matthew 28:18-20",
+                    "John 10:16",
+                    "John 17:20-23"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Acts 2:41-47",
+                    "Acts 20:28",
+                    "Romans 12:4-5",
+                    "1 Corinthians 3:16-17",
+                    "1 Corinthians 12:12-27",
+                    "Ephesians 1:22-23",
+                    "Ephesians 2:19-22",
+                    "Ephesians 4:11-16",
+                    "Ephesians 5:23-32",
+                    "Colossians 1:18",
+                    "Hebrews 10:24-25",
+                    "1 Peter 2:9-10"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "doctrine": "Angelology (Angels)",
+        "summary": "We believe in the existence of angels, who are created spiritual beings that serve God and minister to believers.",
+        "discussion": "Angels are created, spiritual beings with moral judgment and high intelligence, but without physical bodies. They possess great power and perform various tasks for God, including worshipping Him and ministering to heirs of salvation. Satan is a fallen angel who, along with his demons, opposes God and His people, but their ultimate doom is sure.",
+        "key_points": [
+            {
+                "point": "Angels are created spiritual beings.",
+                "scriptures": [
+                    "Colossians 1:16",
+                    "Psalm 148:2-5"
+                ]
+            },
+            {
+                "point": "They do not have physical bodies, though they can appear in human form.",
+                "scriptures": [
+                    "Hebrews 1:14",
+                    "Luke 24:39"
+                ]
+            },
+            {
+                "point": "They function as God's messengers and servants.",
+                "scriptures": [
+                    "Psalm 103:20",
+                    "Hebrews 1:7"
+                ]
+            },
+            {
+                "point": "They minister to believers (heirs of salvation).",
+                "scriptures": [
+                    "Hebrews 1:14",
+                    "Psalm 91:11"
+                ]
+            },
+            {
+                "point": "They were created before the earth.",
+                "scriptures": [
+                    "Job 38:4-7"
+                ]
+            },
+            {
+                "point": "There are elect angels (holy) and fallen angels (demons).",
+                "scriptures": [
+                    "1 Timothy 5:21",
+                    "2 Peter 2:4"
+                ]
+            },
+            {
+                "point": "Satan is a fallen angel and the adversary of God.",
+                "scriptures": [
+                    "Isaiah 14:12-15",
+                    "1 Peter 5:8"
+                ]
+            },
+            {
+                "point": "Angels are organized in ranks (archangels, cherubim, seraphim).",
+                "scriptures": [
+                    "Jude 1:9",
+                    "Isaiah 6:2"
+                ]
+            },
+            {
+                "point": "Angels worship and praise God continuously.",
+                "scriptures": [
+                    "Psalm 148:2",
+                    "Revelation 5:11-12"
+                ]
+            },
+            {
+                "point": "Angels are powerful but not omnipotent, omniscient, or omnipresent.",
+                "scriptures": [
+                    "2 Peter 2:11",
+                    "Psalm 103:20"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 19:1",
+                    "Genesis 28:12",
+                    "Exodus 23:20",
+                    "Deuteronomy 33:2"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 34:7",
+                    "Psalm 91:11",
+                    "Psalm 103:20",
+                    "Psalm 148:2",
+                    "Isaiah 6:1-3",
+                    "Isaiah 14:12-15",
+                    "Ezekiel 28:11-19",
+                    "Daniel 6:22",
+                    "Daniel 10:13"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 4:11",
+                    "Matthew 18:10",
+                    "Matthew 25:41",
+                    "Matthew 26:53",
+                    "Luke 2:9-14",
+                    "Luke 15:10",
+                    "Luke 20:36"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Acts 12:7",
+                    "Ephesians 6:11-12",
+                    "Colossians 1:16",
+                    "Hebrews 1:14",
+                    "1 Peter 1:12",
+                    "1 Peter 5:8",
+                    "2 Peter 2:4",
+                    "Jude 1:6",
+                    "Revelation 5:11",
+                    "Revelation 12:7-9"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "doctrine": "Eschatology (Future Things)",
+        "summary": "We believe in the blessed hope, the personal return of Lord Jesus Christ, and the final judgment.",
+        "discussion": "God, in His own time and in His own way, will bring the world to its appropriate end. According to His promise, Jesus Christ will return personally and visibly in glory to the earth; the dead will be raised; and Christ will judge all men in righteousness. The unrighteous will be consigned to Hell, the place of everlasting punishment. The righteous in their resurrected and glorified bodies will receive their reward and dwell forever in Heaven with the Lord.",
+        "key_points": [
+            {
+                "point": "Christ will return personally and visibly.",
+                "scriptures": [
+                    "John 14:3",
+                    "Acts 1:11"
+                ]
+            },
+            {
+                "point": "We believe in the bodily resurrection of the just and the unjust.",
+                "scriptures": [
+                    "Daniel 12:2",
+                    "John 5:28-29"
+                ]
+            },
+            {
+                "point": "The Rapture is the imminent catching away of the church.",
+                "scriptures": [
+                    "1 Thessalonians 4:17",
+                    "1 Corinthians 15:51-52"
+                ]
+            },
+            {
+                "point": "The Tribulation is a future period of God's judgment on the earth.",
+                "scriptures": [
+                    "Matthew 24:21",
+                    "Revelation 7:14"
+                ]
+            },
+            {
+                "point": "The Millennial Kingdom is the literal 1,000-year reign of Christ.",
+                "scriptures": [
+                    "Revelation 20:4-6",
+                    "Isaiah 11:6-9"
+                ]
+            },
+            {
+                "point": "There will be a final judgment (Great White Throne).",
+                "scriptures": [
+                    "Revelation 20:11-15",
+                    "2 Corinthians 5:10"
+                ]
+            },
+            {
+                "point": "Unbelievers will suffer eternal punishment in the Lake of Fire.",
+                "scriptures": [
+                    "Revelation 20:15",
+                    "Matthew 25:46"
+                ]
+            },
+            {
+                "point": "Believers will enjoy eternal life in the New Heaven and New Earth.",
+                "scriptures": [
+                    "Revelation 21:1",
+                    "2 Peter 3:13"
+                ]
+            },
+            {
+                "point": "Death is not the end; the soul is immortal.",
+                "scriptures": [
+                    "1 Corinthians 15:53-54",
+                    "Ecclesiastes 12:7"
+                ]
+            },
+            {
+                "point": "Understanding the end times motivates holy living today.",
+                "scriptures": [
+                    "2 Peter 3:11",
+                    "1 John 3:2-3"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 3:15",
+                    "Deuteronomy 30:3"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Isaiah 2:2-4",
+                    "Isaiah 11:1-9",
+                    "Isaiah 65:17",
+                    "Daniel 7:13-14",
+                    "Daniel 12:2-3",
+                    "Zechariah 14:4"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 16:27",
+                    "Matthew 24:27-31",
+                    "Matthew 24:36-44",
+                    "Matthew 25:31-46",
+                    "Mark 13:24-27",
+                    "Luke 21:25-28",
+                    "John 5:28-29",
+                    "John 14:1-3"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Acts 1:11",
+                    "Romans 8:18-25",
+                    "1 Corinthians 15:51-57",
+                    "2 Corinthians 5:10",
+                    "Philippians 3:20-21",
+                    "1 Thessalonians 4:13-18",
+                    "1 Thessalonians 5:1-11",
+                    "2 Thessalonians 1:7-10",
+                    "2 Timothy 4:1",
+                    "Titus 2:13",
+                    "Hebrews 9:27-28",
+                    "2 Peter 3:10-13",
+                    "Revelation 20:11-15",
+                    "Revelation 21:1-4",
+                    "Revelation 22:12-20"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "doctrine": "Sanctification (Christian Life)",
+        "summary": "We believe that every believer should live for the glory of God and the well-being of his fellow men, that his conduct should be blameless before the world.",
+        "discussion": "Sanctification is the experience, beginning in regeneration, by which the believer is set apart to God's purposes, and is enabled to progress toward moral and spiritual maturity through the presence and power of the Holy Spirit dwelling in him. Growth in grace should continue throughout the regenerate person's life.",
+        "key_points": [
+            {
+                "point": "Sanctification means being set apart for God's use.",
+                "scriptures": [
+                    "1 Corinthians 1:2",
+                    "2 Timothy 2:21"
+                ]
+            },
+            {
+                "point": "Positional sanctification occurs at salvation (we are saints).",
+                "scriptures": [
+                    "1 Corinthians 6:11",
+                    "Hebrews 10:10"
+                ]
+            },
+            {
+                "point": "Progressive sanctification is the daily process of growing in holiness.",
+                "scriptures": [
+                    "2 Peter 3:18",
+                    "2 Corinthians 3:18"
+                ]
+            },
+            {
+                "point": "Ultimate sanctification happens when we see Christ (glorification).",
+                "scriptures": [
+                    "1 John 3:2",
+                    "Philippians 3:21"
+                ]
+            },
+            {
+                "point": "We are sanctified by the truth of God's Word.",
+                "scriptures": [
+                    "John 17:17",
+                    "Ephesians 5:26"
+                ]
+            },
+            {
+                "point": "The Holy Spirit is the agent of sanctification.",
+                "scriptures": [
+                    "2 Thessalonians 2:13",
+                    "Galatians 5:22"
+                ]
+            },
+            {
+                "point": "We must cooperate with the Spirit by mortifying the deeds of the flesh.",
+                "scriptures": [
+                    "Romans 8:13",
+                    "Colossians 3:5"
+                ]
+            },
+            {
+                "point": "Trials and discipline act as catalysts for sanctification.",
+                "scriptures": [
+                    "James 1:2-4",
+                    "Hebrews 12:10"
+                ]
+            },
+            {
+                "point": "Holiness is commanded by God ('Be ye holy').",
+                "scriptures": [
+                    "1 Peter 1:15-16",
+                    "Leviticus 11:44"
+                ]
+            },
+            {
+                "point": "The goal of sanctification is Christlikeness.",
+                "scriptures": [
+                    "Romans 8:29",
+                    "Ephesians 4:13"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Leviticus 11:44",
+                    "Leviticus 19:2",
+                    "Deuteronomy 10:12"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 1:1-3",
+                    "Psalm 15:1-5",
+                    "Psalm 119:9",
+                    "Micah 6:8"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 5:16",
+                    "Matthew 5:48",
+                    "Matthew 22:37-40",
+                    "Luke 9:23",
+                    "John 15:1-8",
+                    "John 17:15-17"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Romans 6:11-14",
+                    "Romans 12:1-2",
+                    "1 Corinthians 6:19-20",
+                    "2 Corinthians 7:1",
+                    "Galatians 5:22-23",
+                    "Ephesians 4:22-24",
+                    "Ephesians 5:1-8",
+                    "Philippians 1:6",
+                    "Philippians 2:12-13",
+                    "Colossians 3:1-17",
+                    "1 Thessalonians 4:3-7",
+                    "1 Thessalonians 5:23",
+                    "Hebrews 12:14",
+                    "1 Peter 1:15-16",
+                    "1 John 2:6"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "doctrine": "Stewardship (Service)",
+        "summary": "God is the source of all blessings, temporal and spiritual; all that we have and are we owe to Him.",
+        "discussion": "Christians have a spiritual obligation to the whole world, a holy trusteeship in the gospel, and a binding stewardship in their possessions. They are therefore under obligation to serve Him with their time, talents, and material possessions; and should recognize all these as entrusted to them to use for the glory of God and for helping others.",
+        "key_points": [
+            {
+                "point": "God owns everything; we are managers (stewards).",
+                "scriptures": [
+                    "Psalm 24:1",
+                    "Haggai 2:8"
+                ]
+            },
+            {
+                "point": "We are accountable to God for how we use His resources.",
+                "scriptures": [
+                    "Romans 14:12",
+                    "Luke 16:2"
+                ]
+            },
+            {
+                "point": "Stewardship involves time, talent, treasure, and truth.",
+                "scriptures": [
+                    "1 Peter 4:10",
+                    "Ephesians 5:16"
+                ]
+            },
+            {
+                "point": "Giving should be regular, proportionate, and cheerful.",
+                "scriptures": [
+                    "1 Corinthians 16:2",
+                    "2 Corinthians 9:7"
+                ]
+            },
+            {
+                "point": "We are to serve God with our spiritual gifts.",
+                "scriptures": [
+                    "Galatians 5:13",
+                    "Romans 12:11"
+                ]
+            },
+            {
+                "point": "Our bodies are temples of the Holy Spirit and must be cared for.",
+                "scriptures": [
+                    "1 Corinthians 6:19-20",
+                    "Romans 12:1"
+                ]
+            },
+            {
+                "point": "We are stewards of the gospel message.",
+                "scriptures": [
+                    "1 Corinthians 4:1",
+                    "1 Thessalonians 2:4"
+                ]
+            },
+            {
+                "point": "Faithfulness is the requirement for a steward.",
+                "scriptures": [
+                    "1 Corinthians 4:2",
+                    "Matthew 25:21"
+                ]
+            },
+            {
+                "point": "Heavenly rewards are based on our stewardship on earth.",
+                "scriptures": [
+                    "Colossians 3:23-24",
+                    "Matthew 6:20"
+                ]
+            },
+            {
+                "point": "Jesus is the ultimate example of a faithful servant.",
+                "scriptures": [
+                    "Mark 10:45",
+                    "Philippians 2:7"
+                ]
+            }
+        ],
+        "sections": [
+            {
+                "heading": "The Law",
+                "scriptures": [
+                    "Genesis 14:20",
+                    "Leviticus 27:30",
+                    "Deuteronomy 8:18"
+                ]
+            },
+            {
+                "heading": "The Prophets / Psalms",
+                "scriptures": [
+                    "Psalm 24:1",
+                    "Psalm 50:10-12",
+                    "Proverbs 3:9",
+                    "Malachi 3:8-10"
+                ]
+            },
+            {
+                "heading": "The Gospels",
+                "scriptures": [
+                    "Matthew 6:19-21",
+                    "Matthew 25:14-30",
+                    "Mark 12:41-44",
+                    "Luke 12:42-48",
+                    "Luke 16:1-13"
+                ]
+            },
+            {
+                "heading": "The Epistles",
+                "scriptures": [
+                    "Acts 20:35",
+                    "Romans 12:6-8",
+                    "1 Corinthians 4:1-2",
+                    "1 Corinthians 6:20",
+                    "1 Corinthians 16:2",
+                    "2 Corinthians 8:1-15",
+                    "2 Corinthians 9:6-15",
+                    "Ephesians 6:5-8",
+                    "1 Peter 4:10-11"
+                ]
+            }
+        ]
+    }
+]
